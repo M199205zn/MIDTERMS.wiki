@@ -93,6 +93,7 @@ def message(msg, color, x, y):
 - `font.render()`: Creates the text image.
 - `screen.blit()`: Draws the text on the screen.
 
+## def means define functions.## 
 ---
 
 ### **9. Function: Drawing the Snake**
